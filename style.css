@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #faf7f2; 
+    color: #333;
+}
+
+.first {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.first .logo {
+    color: #ffd700;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.first .links {
+    display: flex;
+    gap: 15px;
+}
+
+.first .links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.second {
+    height: 100vh;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.8)), 
+                url('https://obms-tourist.rajasthan.gov.in/uploads/Hawamahal_2_1_2dcc3f37c1.jpg') center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; 
+    padding: 40px 20px;
+}
+
+.second-content {
+    color: white;
+    max-width: 600px;
+}
+
+.second-content h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.second-content p {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    color: #e0e0e0;
+}
+
+.btn {
+    background-color: #d32f2f;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.heading {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.heading h2 {
+    color: #8b3a2b;
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.heading p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.third {
+    padding: 50px 20px;
+}
+
+.third-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 15px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.third-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.third-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.card-text {
+    padding: 15px;
+}
+
+.card-text h3 {
+    color: #8b3a2b;
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.card-text p {
+    font-size: 0.8rem;
+    color: #555;
+    line-height: 1.4;
+}
+
+.fourth {
+    background-color: #efccac;
+    padding: 50px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 20px;
+}
+
+.fourth-text {
+    flex: 1;
+    max-width: 500px;
+}
+
+.fourth-text h2 {
+    color: #8b3a2b;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.fourth-text p {
+    color: #444;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.fourth-img {
+    flex: 1;
+    max-width: 400px;
+}
+
+.fourth-img img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.fifth {
+    padding: 50px 20px;
+}
+
+.fifth-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.fifth-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    width: calc(33.333% - 15px); 
+    min-width: 200px;
+}
+
+.fifth-card h4 {
+    color: #8b3a2b;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+.fifth-card p {
+    font-size: 0.8rem;
+    color: #555;
+    line-height: 1.4;
+}
+
+.sixth {
+    background-color: #4a332a;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.sixth p {
+    font-size: 0.85rem;
+    margin: 5px 0;
+    color: #dcdcdc;
+}
+
+@media (max-width: 768px) {
+    .fourth {
+        flex-direction: column; 
+    }
+    .fifth-grid {
+        flex-direction: column; 
+    }
+    .fifth-card {
+        width: 100%;
+    }
+}
